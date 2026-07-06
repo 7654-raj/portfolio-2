@@ -1,7 +1,8 @@
 import './App.css'
 import Navbar from '../components/Navbar.jsx'
 
-import heroImg from './assets/hero.png'
+import whatsappImg from './assets/WhatsApp Image 2026-07-06 at 4.09.36 PM.jpeg'
+
 
 export default function App() {
   return (
@@ -49,7 +50,7 @@ export default function App() {
 
             <div className="bb-hero-visual" aria-hidden="true">
               <div className="bb-hero-card">
-                <img className="bb-hero-img" src={heroImg} alt="" />
+                <img className="bb-hero-img" src={whatsappImg} alt="" />
                 <div className="bb-hero-card-glow" />
               </div>
 
